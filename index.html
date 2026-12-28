@@ -714,6 +714,36 @@
   }
   .avail-strip span::before{content:""; width:7px; height:7px; border-radius:50%; background:#22d3ee; box-shadow:0 0 8px #22d3ee; flex:none}
   .contact-actions .btn{flex-wrap:wrap; overflow-wrap:anywhere}
+
+  /* ---------- gold accents (royal purple + cyan + gold) ---------- */
+  :root{--gold:#D4AF37; --gold-bright:#F5C542; --gold-ink:#7a5c00}
+  @media (prefers-color-scheme: dark){:root{--gold-ink:#F5C542}}
+  /* section labels */
+  .kicker{color:var(--gold-ink)}
+  .kicker::before{background:linear-gradient(90deg,var(--gold),var(--gold-bright)); height:3px; box-shadow:0 0 10px rgba(212,175,55,.55)}
+  .sb-kicker{color:var(--gold-bright)}
+  /* heading gold underline */
+  .sec-head h2{position:relative; padding-bottom:14px}
+  .sec-head h2::after{content:""; position:absolute; left:0; bottom:0; width:88px; height:4px; border-radius:4px; background:linear-gradient(90deg,var(--gold),var(--gold-bright),transparent)}
+  .contact h2 .hl{box-shadow:inset 0 -0.18em 0 rgba(212,175,55,.65)}
+  /* badges / chips / tags */
+  .avail,.float-chip,.cert-badge,.cert-featured-tag,.tag-ok,.cert-group-head .count{border:1px solid rgba(212,175,55,.75); box-shadow:0 0 0 1px rgba(245,197,66,.18), 0 6px 18px -10px rgba(212,175,55,.8)}
+  .cert-featured-tag{background:linear-gradient(135deg,var(--gold),var(--gold-bright)); color:#2e1065}
+  .chip{border-color:color-mix(in srgb, var(--gold) 45%, var(--line2))}
+  .chip:hover{background:linear-gradient(135deg,var(--gold),var(--gold-bright)); color:#2e1065; border-color:var(--gold)}
+  /* stats */
+  .achievement .stat{border-top:3px solid var(--gold)}
+  .achievement .stat em{color:var(--gold-ink)}
+  .proj-num{color:var(--gold-ink)}
+  /* card / panel borders */
+  .syscard,.proj-card,.achievement,.cert-card,.edu-card{border-color:color-mix(in srgb, var(--gold) 38%, var(--line))}
+  /* buttons hover gold */
+  .btn{border:1px solid transparent}
+  .btn:hover{border-color:var(--gold-bright); box-shadow:0 14px 32px -14px rgba(212,175,55,.85)}
+  .btn-primary:hover{background:linear-gradient(135deg,#7c3aed,#06b6d4 62%,var(--gold-bright)); color:#fff}
+  .btn-ghost:hover,.btn-outline-light:hover{border-color:var(--gold-bright); color:var(--gold-bright)}
+  .btn-live:hover,.btn-github:hover,.btn-linkedin:hover{border-color:var(--gold-bright); box-shadow:0 14px 32px -14px rgba(212,175,55,.85)}
+  .brand .mark{box-shadow:0 0 0 2px rgba(212,175,55,.7), 0 10px 24px -12px rgba(212,175,55,.9)}
 </style>
 </head>
 <body>
